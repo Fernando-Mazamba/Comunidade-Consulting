@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Continental Consulting | Rede Premium de Consultores ISO</title>
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" href="/icon-48.png" sizes="48x48">
+    <link rel="icon" type="image/png" href="/icon-144.png" sizes="144x144">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="description" content="Junte-se à comunidade exclusiva de consultores ISO. Acesso a projetos internacionais, capacitação premium e networking global.">
     <meta name="keywords" content="consultor ISO, certificação ISO, normas ISO, BPF, APPCC, consultoria internacional">
     
@@ -12,7 +16,6 @@
     <link rel="alternate" hreflang="en" href="https://network.continentalconsulting.org/en/">
     <link rel="alternate" hreflang="pt" href="https://network.continentalconsulting.org/pt/">
     <link rel="alternate" hreflang="x-default" href="https://network.continentalconsulting.org/">
-    <link rel="icon" href="/logo/logo.png">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Continental Consulting | Rede Premium de Consultores ISO">
     <meta property="og:image" content="https://network.continentalconsulting.org/logo/logo.png">
@@ -961,9 +964,10 @@
                     body: JSON.stringify({
                         nombre: data.get('nombre'),
                         email: data.get('email'),
+                        whatsapp: data.get('telefono'),
                         servicio: 'Aplicación a la Red de Consultores',
                         norma: standards,
-                        mensaje: `Teléfono: ${data.get('telefono')}\nPaís: ${data.get('pais_residencia')}\nExperiencia: ${data.get('experiencia')} años\nNormas: ${standards}\nMotivación: ${data.get('motivacion')}`,
+                        mensaje: `País: ${data.get('pais_residencia')}\nExperiencia: ${data.get('experiencia')} años\nNormas: ${standards}\nMotivación: ${data.get('motivacion')}`,
                         idioma: document.documentElement.lang,
                         pagina: location.href.split('#')[0]
                     })
