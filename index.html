@@ -7,43 +7,16 @@
     <meta name="description" content="Únase a la comunidad exclusiva de consultores ISO. Acceso a proyectos internacionales, capacitación premium y networking global.">
     <meta name="keywords" content="consultor ISO, certificación ISO, normas ISO, BPM, HACCP, consultoría internacional">
     
-    <!-- Meta Pixel Code -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', 'TU_PIXEL_ID_AQUI');
-    fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=TU_PIXEL_ID_AQUI&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
-    
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
-    <!-- End Google Tag Manager -->
-    
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'GA_MEASUREMENT_ID');
-    </script>
-    <!-- End Google Analytics -->
-    
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="canonical" href="https://network.continentalconsulting.org/">
+    <link rel="alternate" hreflang="es" href="https://network.continentalconsulting.org/">
+    <link rel="alternate" hreflang="en" href="https://network.continentalconsulting.org/en/">
+    <link rel="alternate" hreflang="pt" href="https://network.continentalconsulting.org/pt/">
+    <link rel="alternate" hreflang="x-default" href="https://network.continentalconsulting.org/">
+    <link rel="icon" href="/logo/logo.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Continental Consulting | Red Premium de Consultores ISO">
+    <meta property="og:image" content="https://network.continentalconsulting.org/logo/logo.png">
+    <link rel="stylesheet" href="assets/tailwind.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
     
@@ -137,11 +110,13 @@
         }
         
         .mobile-menu {
+            visibility: hidden;
             transform: translateX(-100%);
-            transition: transform 0.3s ease;
+            transition: transform 0.3s ease, visibility 0.3s;
         }
         
         .mobile-menu.open {
+            visibility: visible;
             transform: translateX(0);
         }
         
@@ -253,16 +228,26 @@
                 background-color: white;
             }
         }
+
+        html { scroll-padding-top: 90px; }
+        @media (min-width: 1024px) { .counter { font-size: 2.6rem; } }
+        .lang-link { display: inline-flex; align-items: center; gap: .3rem; font-size: .85rem; font-weight: 600; color: #374151; padding: .3rem; border-bottom: 2px solid transparent; }
+        .lang-link img { width: 24px; height: 18px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.15); }
+        .lang-link[aria-current], .lang-link:hover { border-bottom-color: var(--accent); }
+        .seal-link { display: block; width: 148px; padding: 1rem .5rem; border-radius: 12px; text-align: center; font-weight: 600; font-size: .85rem; color: #fff; transition: transform .3s, background .3s; }
+        .seal-link:hover, .seal-link:focus-visible { transform: translateY(-5px); background: rgba(255,255,255,.12); }
+        .seal-link img { width: 112px; height: 112px; margin: 0 auto .7rem; }
+        .faq summary { cursor: pointer; font-weight: 600; padding: 1rem 1.2rem; }
+        .faq p { padding: 0 1.2rem 1.1rem; }
+        a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent-light); outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) { .floating { animation: none; } .seal-link, .benefit-card { transition: none; } }
     </style>
 </head>
 <body class="bg-white">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    
     <!-- WhatsApp Floating Button - Otimizado para todos dispositivos -->
     <div class="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 tap-target">
         <a href="https://wa.me/595981123207?text=Hola,%20quiero%20ser%20parte%20de%20la%20comunidad%20de%20consultores%20Continental%20y%20acceder%20a%20proyectos%20internacionales" 
-           target="_blank" 
+           target="_blank" rel="noopener" 
            class="btn-whatsapp text-white p-3 md:p-4 rounded-full shadow-lg flex items-center justify-center tap-target"
            style="width: 56px; height: 56px;">
             <i class="fab fa-whatsapp text-xl md:text-2xl"></i>
@@ -285,23 +270,25 @@
             </div>
             
             <!-- Desktop Menu -->
-            <nav class="hidden md:flex space-x-4 lg:space-x-6">
-                <a href="#beneficios" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm lg:text-base">Beneficios</a>
-                <a href="#estadisticas" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm lg:text-base">Resultados</a>
-                <a href="#testimonios" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm lg:text-base">Testimonios</a>
-                <a href="#registro" class="bg-gradient-to-r from-blue-700 to-blue-900 text-white font-bold py-2 px-4 lg:px-5 rounded-lg hover:opacity-90 transition duration-300 text-sm lg:text-base">
-                    Aplicar Ahora
-                </a>
+            <nav class="hidden lg:flex items-center space-x-4 xl:space-x-6">
+                <a href="#beneficios" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm xl:text-base">Beneficios</a>
+                <a href="#normas" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm xl:text-base">Normas</a>
+                <a href="#cursos" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm xl:text-base">Cursos</a>
+                <a href="#proceso" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm xl:text-base">Proceso</a>
+                <a href="#testimonios" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm xl:text-base">Testimonios</a>
+                <a href="https://www.continentalconsulting.org/" class="text-gray-700 font-medium hover:text-blue-700 transition duration-300 text-sm xl:text-base">Sitio principal</a>
+                <span class="flex items-center space-x-2" role="group" aria-label="Idioma"><a href="./" class="lang-link" hreflang="es" lang="es" aria-current="true"><img src="assets/flags/es.svg" alt="" width="24" height="18">ES</a><a href="en/" class="lang-link" hreflang="en" lang="en"><img src="assets/flags/gb.svg" alt="" width="24" height="18">EN</a><a href="pt/" class="lang-link" hreflang="pt" lang="pt"><img src="assets/flags/pt.svg" alt="" width="24" height="18">PT</a></span>
+                <a href="#registro" class="bg-gradient-to-r from-blue-700 to-blue-900 text-white font-bold py-2 px-4 rounded-lg hover:opacity-90 transition duration-300 text-sm xl:text-base">Aplicar Ahora</a>
             </nav>
             
             <!-- Mobile Menu Button -->
-            <button id="mobile-menu-button" class="md:hidden text-blue-900 tap-target" aria-label="Abrir menú">
+            <button id="mobile-menu-button" class="lg:hidden text-blue-900 tap-target" aria-label="Abrir menú">
                 <i class="fas fa-bars text-xl"></i>
             </button>
         </div>
         
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="mobile-menu fixed inset-0 z-50 bg-white p-4 md:hidden">
+        <div id="mobile-menu" class="mobile-menu fixed inset-0 z-50 bg-white p-4 overflow-y-auto lg:hidden">
             <div class="flex justify-between items-center mb-6">
                 <div class="flex items-center">
                     <div class="logo-container mr-3">
@@ -313,18 +300,20 @@
                 </button>
             </div>
             
-            <nav class="flex flex-col space-y-4">
+            <nav class="flex flex-col">
                 <a href="#beneficios" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Beneficios</a>
-                <a href="#estadisticas" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Resultados</a>
+                <a href="#normas" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Normas</a>
+                <a href="#cursos" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Cursos</a>
+                <a href="#proceso" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Proceso</a>
                 <a href="#testimonios" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Testimonios</a>
-                <a href="#registro" class="bg-gradient-to-r from-blue-700 to-blue-900 text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition duration-300 text-center mt-4 tap-target">
-                    Aplicar Ahora
-                </a>
+                <a href="https://www.continentalconsulting.org/" class="text-gray-700 font-medium text-lg py-3 border-b border-gray-100 tap-target">Sitio principal</a>
+                <div class="flex space-x-4 py-3"><span class="flex items-center space-x-2" role="group" aria-label="Idioma"><a href="./" class="lang-link" hreflang="es" lang="es" aria-current="true"><img src="assets/flags/es.svg" alt="" width="24" height="18">ES</a><a href="en/" class="lang-link" hreflang="en" lang="en"><img src="assets/flags/gb.svg" alt="" width="24" height="18">EN</a><a href="pt/" class="lang-link" hreflang="pt" lang="pt"><img src="assets/flags/pt.svg" alt="" width="24" height="18">PT</a></span></div>
+                <a href="#registro" class="bg-gradient-to-r from-blue-700 to-blue-900 text-white font-bold py-3 px-4 rounded-lg text-center mt-2 tap-target">Aplicar Ahora</a>
             </nav>
             
-            <div class="absolute bottom-4 left-4 right-4">
+            <div class="mt-4">
                 <a href="https://wa.me/595981123207?text=Hola,%20quiero%20ser%20parte%20de%20la%20comunidad%20de%20consultores%20Continental" 
-                   target="_blank"
+                   target="_blank" rel="noopener"
                    class="btn-whatsapp text-white font-bold py-3 px-4 rounded-lg text-center flex items-center justify-center tap-target">
                     <i class="fab fa-whatsapp mr-2"></i> WhatsApp
                 </a>
@@ -349,7 +338,7 @@
                             <i class="fas fa-user-plus mr-2"></i>Aplicar para Vacante
                         </a>
                         <a href="https://wa.me/595981123207?text=Hola,%20quiero%20información%20sobre%20cómo%20ser%20consultor%20Continental" 
-                           target="_blank"
+                           target="_blank" rel="noopener"
                            class="bg-transparent border-2 border-white text-white font-bold py-3 px-5 md:py-3 md:px-6 rounded-lg text-center hover:bg-white hover:bg-opacity-10 transition duration-300 text-sm md:text-base tap-target">
                             <i class="fab fa-whatsapp mr-2"></i>Consultar por WhatsApp
                         </a>
@@ -384,7 +373,7 @@
             
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 lg:gap-8">
                 <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
-                    <div class="counter mb-1 md:mb-2" id="counter1">0</div>
+                    <div class="counter mb-1 md:mb-2" id="counter1">2.800.000</div>
                     <p class="text-gray-600 font-medium text-sm md:text-base">Facturación adicional generada para consultores en 2024</p>
                     <div class="mt-3 md:mt-4 text-blue-600">
                         <i class="fas fa-dollar-sign text-lg md:text-xl"></i>
@@ -392,7 +381,7 @@
                 </div>
                 
                 <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
-                    <div class="counter mb-1 md:mb-2" id="counter2">0</div>
+                    <div class="counter mb-1 md:mb-2" id="counter2">187</div>
                     <p class="text-gray-600 font-medium text-sm md:text-base">Proyectos internacionales conducidos por nuestros aliados</p>
                     <div class="mt-3 md:mt-4 text-green-600">
                         <i class="fas fa-briefcase text-lg md:text-xl"></i>
@@ -400,7 +389,7 @@
                 </div>
                 
                 <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
-                    <div class="counter mb-1 md:mb-2" id="counter3">0</div>
+                    <div class="counter mb-1 md:mb-2" id="counter3">156</div>
                     <p class="text-gray-600 font-medium text-sm md:text-base">Consultores ISO activos en nuestra red premium</p>
                     <div class="mt-3 md:mt-4 text-orange-600">
                         <i class="fas fa-user-tie text-lg md:text-xl"></i>
@@ -408,7 +397,7 @@
                 </div>
                 
                 <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
-                    <div class="counter mb-1 md:mb-2" id="counter4">0</div>
+                    <div class="counter mb-1 md:mb-2" id="counter4">28</div>
                     <p class="text-gray-600 font-medium text-sm md:text-base">Países con empresas aliadas de Continental</p>
                     <div class="mt-3 md:mt-4 text-purple-600">
                         <i class="fas fa-globe-americas text-lg md:text-xl"></i>
@@ -418,7 +407,7 @@
             
             <div class="mt-8 md:mt-12 text-center">
                 <a href="https://wa.me/595981123207?text=Hola,%20quiero%20ser%20parte%20de%20estas%20estadísticas%20de%20éxito%20como%20consultor%20Continental" 
-                   target="_blank"
+                   target="_blank" rel="noopener"
                    class="inline-flex items-center bg-gradient-to-r from-green-500 to-green-600 text-white font-bold py-2 md:py-3 px-4 md:px-6 rounded-lg hover:opacity-90 transition duration-300 text-sm md:text-base tap-target">
                     <i class="fab fa-whatsapp mr-2"></i> ¿Quiere ser parte de estas estadísticas?
                 </a>
@@ -486,8 +475,114 @@
         </div>
     </section>
 
+    <!-- Normas -->
+    <section id="normas" class="bg-gradient-to-br from-blue-900 to-blue-800 text-white py-12 md:py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-8 md:mb-12">
+                <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-white mb-3 md:mb-4">Normas en las que Trabajamos</h2>
+                <p class="text-base md:text-lg text-blue-100 max-w-3xl mx-auto">Entre en cada norma para ver requisitos, documentos y cursos</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 md:gap-4">
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-9001.html"><img src="assets/seals/es/9001.svg" alt="ISO 9001" width="112" height="112" loading="lazy">Calidad</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-14001.html"><img src="assets/seals/es/14001.svg" alt="ISO 14001" width="112" height="112" loading="lazy">Medio ambiente</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-45001.html"><img src="assets/seals/es/45001.svg" alt="ISO 45001" width="112" height="112" loading="lazy">Seguridad y salud</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-22000.html"><img src="assets/seals/es/22000.svg" alt="ISO 22000" width="112" height="112" loading="lazy">Inocuidad alimentaria</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-iec-27001.html"><img src="assets/seals/es/27001.svg" alt="ISO 27001" width="112" height="112" loading="lazy">Seguridad de la información</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-50001.html"><img src="assets/seals/es/50001.svg" alt="ISO 50001" width="112" height="112" loading="lazy">Energía</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-22301.html"><img src="assets/seals/es/22301.svg" alt="ISO 22301" width="112" height="112" loading="lazy">Continuidad del negocio</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-37001.html"><img src="assets/seals/es/37001.svg" alt="ISO 37001" width="112" height="112" loading="lazy">Antisoborno</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-13485.html"><img src="assets/seals/es/13485.svg" alt="ISO 13485" width="112" height="112" loading="lazy">Dispositivos médicos</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-iec-17020.html"><img src="assets/seals/es/17020.svg" alt="ISO 17020" width="112" height="112" loading="lazy">Organismos de inspección</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-iec-17025.html"><img src="assets/seals/es/17025.svg" alt="ISO 17025" width="112" height="112" loading="lazy">Laboratorios</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-31000.html"><img src="assets/seals/es/31000.svg" alt="ISO 31000" width="112" height="112" loading="lazy">Gestión de riesgos</a>
+                <a class="seal-link" href="https://www.continentalconsulting.org/iso-41001.html"><img src="assets/seals/es/41001.svg" alt="ISO 41001" width="112" height="112" loading="lazy">Gestión de instalaciones</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos con IA -->
+    <section id="cursos" class="py-12 md:py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-8 md:mb-12">
+                <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-900 mb-3 md:mb-4">Cursos con Inteligencia Artificial</h2>
+                <p class="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">Formación para consultores que quieren implementar, auditar y automatizar con ayuda de la IA</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                <a href="https://www.continentalconsulting.org/capacitacao.html#cursos-ia" class="benefit-card block p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="bg-blue-100 text-blue-700 w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-3 md:mb-4"><i class="fas fa-cogs text-xl md:text-2xl"></i></div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 md:mb-3 text-gray-900">Implementación de Sistemas de Gestión con IA</h3>
+                    <p class="text-gray-600 text-sm md:text-base mb-3">Requisitos de la norma y diagnóstico inicial. Mapas de procesos, riesgos y documentos con apoyo de IA.</p>
+                    <span class="text-blue-700 font-bold text-sm md:text-base">Ver curso <i class="fas fa-arrow-right ml-1"></i></span>
+                </a>
+                <a href="https://www.continentalconsulting.org/capacitacao.html#cursos-ia" class="benefit-card block p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="bg-purple-100 text-purple-700 w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-3 md:mb-4"><i class="fas fa-search text-xl md:text-2xl"></i></div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 md:mb-3 text-gray-900">Auditor Interno con IA</h3>
+                    <p class="text-gray-600 text-sm md:text-base mb-3">Plan de auditoría según ISO 19011. Análisis previo de registros con IA.</p>
+                    <span class="text-blue-700 font-bold text-sm md:text-base">Ver curso <i class="fas fa-arrow-right ml-1"></i></span>
+                </a>
+                <a href="https://www.continentalconsulting.org/capacitacao.html#cursos-ia" class="benefit-card block p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="bg-red-100 text-red-700 w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-3 md:mb-4"><i class="fas fa-user-tie text-xl md:text-2xl"></i></div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 md:mb-3 text-gray-900">Auditor Líder con IA</h3>
+                    <p class="text-gray-600 text-sm md:text-base mb-3">Programa de auditoría y dirección de equipos. Muestreo y análisis de datos con IA.</p>
+                    <span class="text-blue-700 font-bold text-sm md:text-base">Ver curso <i class="fas fa-arrow-right ml-1"></i></span>
+                </a>
+                <a href="https://www.continentalconsulting.org/capacitacao.html#cursos-ia" class="benefit-card block p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="bg-green-100 text-green-700 w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-3 md:mb-4"><i class="fas fa-robot text-xl md:text-2xl"></i></div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 md:mb-3 text-gray-900">Automatización de Procesos con IA</h3>
+                    <p class="text-gray-600 text-sm md:text-base mb-3">Detección de tareas repetitivas. Flujos con avisos, aprobaciones y registros.</p>
+                    <span class="text-blue-700 font-bold text-sm md:text-base">Ver curso <i class="fas fa-arrow-right ml-1"></i></span>
+                </a>
+                <a href="https://www.continentalconsulting.org/capacitacao.html#cursos-ia" class="benefit-card block p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="bg-orange-100 text-orange-700 w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-3 md:mb-4"><i class="fas fa-comments text-xl md:text-2xl"></i></div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 md:mb-3 text-gray-900">IA para Equipos de Gestión</h3>
+                    <p class="text-gray-600 text-sm md:text-base mb-3">Cómo pedir bien las cosas a un asistente de IA. Informes, actas, resúmenes e indicadores.</p>
+                    <span class="text-blue-700 font-bold text-sm md:text-base">Ver curso <i class="fas fa-arrow-right ml-1"></i></span>
+                </a>
+                <a href="https://www.continentalconsulting.org/capacitacao.html#cursos-ia" class="benefit-card block p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="bg-indigo-100 text-indigo-700 w-12 h-12 md:w-14 md:h-14 rounded-lg flex items-center justify-center mb-3 md:mb-4"><i class="fas fa-brain text-xl md:text-2xl"></i></div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 md:mb-3 text-gray-900">ISO/IEC 42001: Gestión de la IA</h3>
+                    <p class="text-gray-600 text-sm md:text-base mb-3">Qué pide la norma de sistemas de gestión de IA. Roles, políticas e inventario de usos de IA.</p>
+                    <span class="text-blue-700 font-bold text-sm md:text-base">Ver curso <i class="fas fa-arrow-right ml-1"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="py-12 md:py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-8 md:mb-12">
+                <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-900 mb-3 md:mb-4">Cómo Aplicar</h2>
+                <p class="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">Tres pasos para iniciar su proceso de selección</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="counter mb-1 md:mb-2">1</div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 text-gray-900">Complete el formulario</h3>
+                    <p class="text-gray-600 text-sm md:text-base">Cuéntenos su experiencia, su país y las normas que domina.</p>
+                </div>
+                <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="counter mb-1 md:mb-2">2</div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 text-gray-900">Revisamos su perfil</h3>
+                    <p class="text-gray-600 text-sm md:text-base">Comparamos su experiencia con las normas y los proyectos de la red.</p>
+                </div>
+                <div class="bg-white p-4 md:p-6 rounded-lg md:rounded-xl shadow-md">
+                    <div class="counter mb-1 md:mb-2">3</div>
+                    <h3 class="text-base md:text-lg font-bold mb-2 text-gray-900">Le contactamos</h3>
+                    <p class="text-gray-600 text-sm md:text-base">Recibirá nuestra respuesta en 24-48 horas hábiles.</p>
+                </div>
+            </div>
+            <div class="faq max-w-3xl mx-auto mt-10">
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-4 text-center">Preguntas Frecuentes</h3>
+                <details class="bg-white rounded-lg shadow-md mb-3"><summary>¿Puedo aplicar si trabajo con una sola norma?</summary><p class="text-gray-600">Sí. Marque en el formulario la norma o las normas en las que tiene experiencia.</p></details>
+                <details class="bg-white rounded-lg shadow-md mb-3"><summary>¿Puedo aplicar desde otro país?</summary><p class="text-gray-600">Sí. Indique su país de residencia y su teléfono con código de país.</p></details>
+                <details class="bg-white rounded-lg shadow-md mb-3"><summary>¿Cuántos años de experiencia necesito?</summary><p class="text-gray-600">El formulario acepta perfiles desde 1 año de experiencia. Cada aplicación se revisa de forma individual.</p></details>
+            </div>
+        </div>
+    </section>
+
     <!-- Testimonials Section - Responsiva -->
-    <section id="testimonios" class="py-12 md:py-16 bg-gray-50">
+    <section id="testimonios" class="py-12 md:py-16 bg-white">
         <div class="container mx-auto px-4">
             <div class="text-center mb-8 md:mb-12">
                 <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-900 mb-3 md:mb-4">Testimonios de Nuestros Consultores</h2>
@@ -497,7 +592,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8">
                 <div class="testimonial-card p-4 md:p-6 lg:p-8 rounded-lg md:rounded-xl shadow-md">
                     <div class="flex items-center mb-4 md:mb-6">
-                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Carlos Mendes" class="w-10 h-10 md:w-12 md:h-12 rounded-full mr-3 md:mr-4">
+                        <span class="flex items-center justify-center flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full mr-3 md:mr-4 bg-blue-100 text-blue-700 font-bold" aria-hidden="true">CM</span>
                         <div>
                             <h4 class="font-bold text-gray-900 text-sm md:text-base">Carlos Mendes</h4>
                             <p class="text-xs md:text-sm text-gray-600">Consultor ISO 9001/14001 | 8 años de experiencia</p>
@@ -515,7 +610,7 @@
                 
                 <div class="testimonial-card p-4 md:p-6 lg:p-8 rounded-lg md:rounded-xl shadow-md">
                     <div class="flex items-center mb-4 md:mb-6">
-                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Ana Silva" class="w-10 h-10 md:w-12 md:h-12 rounded-full mr-3 md:mr-4">
+                        <span class="flex items-center justify-center flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full mr-3 md:mr-4 bg-blue-100 text-blue-700 font-bold" aria-hidden="true">AS</span>
                         <div>
                             <h4 class="font-bold text-gray-900 text-sm md:text-base">Ana Silva</h4>
                             <p class="text-xs md:text-sm text-gray-600">Especialista ISO 27001 | 6 años de experiencia</p>
@@ -533,7 +628,7 @@
                 
                 <div class="testimonial-card p-4 md:p-6 lg:p-8 rounded-lg md:rounded-xl shadow-md">
                     <div class="flex items-center mb-4 md:mb-6">
-                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Roberto Almeida" class="w-10 h-10 md:w-12 md:h-12 rounded-full mr-3 md:mr-4">
+                        <span class="flex items-center justify-center flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full mr-3 md:mr-4 bg-blue-100 text-blue-700 font-bold" aria-hidden="true">RA</span>
                         <div>
                             <h4 class="font-bold text-gray-900 text-sm md:text-base">Roberto Almeida</h4>
                             <p class="text-xs md:text-sm text-gray-600">Consultor ISO 45001/22000 | 12 años de experiencia</p>
@@ -552,7 +647,7 @@
             
             <div class="mt-8 md:mt-12 text-center">
                 <a href="https://wa.me/595981123207?text=Hola,%20quiero%20conocer%20más%20testimonios%20de%20consultores%20Continental%20antes%20de%20aplicar" 
-                   target="_blank"
+                   target="_blank" rel="noopener"
                    class="inline-flex items-center bg-gradient-to-r from-blue-600 to-blue-800 text-white font-bold py-2 md:py-3 px-4 md:px-6 rounded-lg hover:opacity-90 transition duration-300 text-sm md:text-base tap-target">
                     <i class="fab fa-whatsapp mr-2"></i> ¿Tiene preguntas sobre los testimonios?
                 </a>
@@ -577,7 +672,7 @@
                                 <p class="text-gray-600 text-xs md:text-sm">Solo 1 de cada 8 aplicaciones es aprobada</p>
                             </div>
                             <a href="https://wa.me/595981123207?text=Tengo%20dudas%20sobre%20el%20formulario%20de%20aplicación%20para%20consultor%20Continental" 
-                               target="_blank"
+                               target="_blank" rel="noopener"
                                class="btn-whatsapp text-white font-bold py-2 px-3 md:py-2 md:px-4 rounded-lg text-xs md:text-sm flex items-center tap-target">
                                 <i class="fab fa-whatsapp mr-1 md:mr-2"></i> Dudas por WhatsApp
                             </a>
@@ -684,6 +779,26 @@
                                             <span class="ml-2">ISO 22301</span>
                                         </label>
                                         <label class="flex items-center text-sm md:text-base">
+                                            <input type="checkbox" name="normas[]" value="ISO/IEC 17020" class="form-checkbox text-blue-600 h-4 w-4 md:h-5 md:w-5">
+                                            <span class="ml-2">ISO/IEC 17020</span>
+                                        </label>
+                                        <label class="flex items-center text-sm md:text-base">
+                                            <input type="checkbox" name="normas[]" value="ISO/IEC 17025" class="form-checkbox text-blue-600 h-4 w-4 md:h-5 md:w-5">
+                                            <span class="ml-2">ISO/IEC 17025</span>
+                                        </label>
+                                        <label class="flex items-center text-sm md:text-base">
+                                            <input type="checkbox" name="normas[]" value="ISO 31000" class="form-checkbox text-blue-600 h-4 w-4 md:h-5 md:w-5">
+                                            <span class="ml-2">ISO 31000</span>
+                                        </label>
+                                        <label class="flex items-center text-sm md:text-base">
+                                            <input type="checkbox" name="normas[]" value="ISO 41001" class="form-checkbox text-blue-600 h-4 w-4 md:h-5 md:w-5">
+                                            <span class="ml-2">ISO 41001</span>
+                                        </label>
+                                        <label class="flex items-center text-sm md:text-base">
+                                            <input type="checkbox" name="normas[]" value="ISO/IEC 42001" class="form-checkbox text-blue-600 h-4 w-4 md:h-5 md:w-5">
+                                            <span class="ml-2">ISO/IEC 42001</span>
+                                        </label>
+                                        <label class="flex items-center text-sm md:text-base">
                                             <input type="checkbox" id="otras_normas" name="normas[]" value="Otras" class="form-checkbox text-blue-600 h-4 w-4 md:h-5 md:w-5">
                                             <span class="ml-2">Otras normas</span>
                                         </label>
@@ -717,7 +832,7 @@
                             
                             <div class="mt-6 md:mt-8">
                                 <button type="submit" class="w-full bg-gradient-to-r from-blue-700 to-blue-900 text-white font-bold py-3 md:py-4 px-4 md:px-8 rounded-lg hover:opacity-90 transition duration-300 text-sm md:text-base tap-target">
-                                    <i class="fas fa-paper-plane mr-2"></i>Enviar Aplicación
+                                    <i class="fas fa-paper-plane mr-2"></i>Enviar
                                 </button>
                                 <p class="text-gray-500 text-xs md:text-sm mt-3 md:mt-4 text-center">
                                     * Campos obligatorios. Nos contactaremos en 24-48 horas.
@@ -726,7 +841,7 @@
                         </form>
                         
                         <!-- Mensajes de respuesta -->
-                        <div id="success-message" class="hidden mt-4 md:mt-6 p-3 md:p-4 bg-green-100 text-green-700 rounded-lg">
+                        <div id="success-message" role="status" class="hidden mt-4 md:mt-6 p-3 md:p-4 bg-green-100 text-green-700 rounded-lg">
                             <div class="flex items-center">
                                 <i class="fas fa-check-circle text-lg md:text-xl mr-2 md:mr-3"></i>
                                 <div>
@@ -736,7 +851,7 @@
                             </div>
                         </div>
                         
-                        <div id="error-message" class="hidden mt-4 md:mt-6 p-3 md:p-4 bg-red-100 text-red-700 rounded-lg">
+                        <div id="error-message" role="alert" class="hidden mt-4 md:mt-6 p-3 md:p-4 bg-red-100 text-red-700 rounded-lg">
                             <div class="flex items-center">
                                 <i class="fas fa-exclamation-circle text-lg md:text-xl mr-2 md:mr-3"></i>
                                 <div>
@@ -754,7 +869,7 @@
                                     <p class="font-bold text-gray-900 text-sm md:text-base">¿Prefiere aplicar por WhatsApp?</p>
                                     <p class="text-xs md:text-sm text-gray-600">Envíe "QUIERO SER CONSULTOR CONTINENTAL" al 
                                         <a href="https://wa.me/595981123207?text=QUIERO%20SER%20CONSULTOR%20CONTINENTAL" 
-                                           target="_blank" 
+                                           target="_blank" rel="noopener" 
                                            class="text-green-600 font-bold">+595 981 123207</a>
                                     </p>
                                 </div>
@@ -782,7 +897,7 @@
                 <div class="text-center md:text-right">
                     <div class="mb-3 md:mb-4">
                         <a href="https://wa.me/595981123207?text=Hola,%20quiero%20ser%20parte%20de%20la%20comunidad%20de%20consultores%20Continental" 
-                           target="_blank"
+                           target="_blank" rel="noopener"
                            class="inline-flex items-center bg-green-600 text-white font-bold py-2 px-3 md:py-2 md:px-4 rounded-lg hover:bg-green-700 transition duration-300 text-sm md:text-base tap-target">
                             <i class="fab fa-whatsapp mr-2"></i> WhatsApp +595 981 123207
                         </a>
@@ -798,10 +913,10 @@
             </div>
             
             <div class="border-t border-gray-800 mt-6 md:mt-8 pt-6 md:pt-8 text-center text-gray-400">
-                <p class="text-sm md:text-base">© 2025 Continental Consulting. Comunidad exclusiva de consultores ISO.</p>
+                <p class="text-sm md:text-base">© 2026 Continental Consulting. Comunidad exclusiva de consultores ISO.</p>
                 <p class="text-xs md:text-sm mt-2">Contacto directo por WhatsApp: 
                     <a href="https://wa.me/595981123207?text=Hola,%20quiero%20información%20sobre%20la%20comunidad%20de%20consultores%20Continental" 
-                       target="_blank" 
+                       target="_blank" rel="noopener" 
                        class="text-green-400 font-bold">+595 981 123207</a>
                 </p>
             </div>
@@ -848,10 +963,10 @@
             const timer = setInterval(() => {
                 start += increment;
                 if (start >= finalValue) {
-                    element.textContent = finalValue.toLocaleString();
+                    element.textContent = finalValue.toLocaleString('de-DE');
                     clearInterval(timer);
                 } else {
-                    element.textContent = Math.floor(start).toLocaleString();
+                    element.textContent = Math.floor(start).toLocaleString('de-DE');
                 }
             }, 16);
         }
@@ -884,170 +999,66 @@
             });
         }
         
-        // Google Apps Script Integration
+        // Envío: la base privada guarda la aplicación y avisa por correo. La hoja anterior de la red también la recibe.
+        const API_URL = 'https://script.google.com/macros/s/AKfycbyrNgAO9QrDBxLBsEu4hWh8u7biA3S1Bhu43Q6UZWRLH-w2efsaApee3Aa4kp3TbP2cWA/exec';
+        const HOJA_RED_URL = 'https://script.google.com/macros/s/AKfycbzWhshYyCCrQYKr6PcN3HnSl2kWtNefeyQD1QjEeKIgQh-zJDamVrBON9BTEZRhtkv0/exec';
         const registrationForm = document.getElementById('registration-form');
         const successMessage = document.getElementById('success-message');
         const errorMessage = document.getElementById('error-message');
         const errorText = document.getElementById('error-text');
-        const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzWhshYyCCrQYKr6PcN3HnSl2kWtNefeyQD1QjEeKIgQh-zJDamVrBON9BTEZRhtkv0/exec';
-        
-        if (registrationForm) {
-            registrationForm.addEventListener('submit', async function(e) {
-                e.preventDefault();
-                
-                // Mostrar estado de carga
-                const submitButton = this.querySelector('button[type="submit"]');
-                const originalButtonText = submitButton.innerHTML;
-                submitButton.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Enviando...';
-                submitButton.disabled = true;
-                
-                // Ocultar mensajes anteriores
-                successMessage.classList.add('hidden');
-                errorMessage.classList.add('hidden');
-                
-                try {
-                    // Crear FormData con todos los campos
-                    const formData = new FormData(this);
-                    
-                    // DEBUG: Verificar todos los campos del FormData
-                    console.log('=== DEBUG: Campos del FormData ===');
-                    for (let [key, value] of formData.entries()) {
-                        console.log(`${key}: ${value}`);
-                    }
-                    
-                    // Procesar checkboxes de normas para enviar como string separado por comas
-                    const normasCheckboxes = this.querySelectorAll('input[name="normas[]"]:checked');
-                    const normasValues = Array.from(normasCheckboxes).map(cb => cb.value);
-                    
-                    // Si se seleccionó "Otras" y hay texto especificado, agregarlo
-                    if (normasValues.includes('Otras')) {
-                        const otrasNormasText = document.getElementById('especificar_normas');
-                        if (otrasNormasText && otrasNormasText.value.trim()) {
-                            // Reemplazar "Otras" por el texto especificado
-                            const index = normasValues.indexOf('Otras');
-                            normasValues[index] = `Otras: ${otrasNormasText.value.trim()}`;
-                        }
-                    }
-                    
-                    // Agregar normas como string separado por comas
-                    formData.set('normas', normasValues.join(', '));
-                    
-                    // DEBUG: Mostrar datos que se enviarán
-                    console.log('País de residencia:', formData.get('pais_residencia'));
-                    console.log('Normas seleccionadas:', normasValues.join(', '));
-                    
-                    // Enviar a Google Apps Script
-                    const response = await fetch(GOOGLE_APPS_SCRIPT_URL, {
-                        method: 'POST',
-                        body: formData
-                    });
-                    
-                    if (response.ok) {
-                        // Éxito
-                        successMessage.classList.remove('hidden');
-                        errorMessage.classList.add('hidden');
-                        
-                        // Limpiar formulario
-                        this.reset();
-                        
-                        // Ocultar campo "Otras normas" si estaba visible
-                        if (otrasNormasInput) {
-                            otrasNormasInput.classList.add('hidden');
-                        }
-                        
-                        // Track conversion events
-                        if (typeof fbq !== 'undefined') {
-                            fbq('track', 'Lead');
-                        }
-                        
-                        if (typeof gtag !== 'undefined') {
-                            gtag('event', 'conversion', {
-                                'send_to': 'GA_MEASUREMENT_ID/lead_form_submission',
-                                'value': 1.0,
-                                'currency': 'USD'
-                            });
-                        }
-                        
-                        // DataLayer push for Google Tag Manager
-                        window.dataLayer = window.dataLayer || [];
-                        window.dataLayer.push({
-                            'event': 'form_submission',
-                            'form_type': 'consultor_application',
-                            'status': 'success'
-                        });
-                        
-                        // Desplazar a mensaje de éxito
-                        setTimeout(() => {
-                            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                        }, 100);
-                        
-                    } else {
-                        // Error del servidor
-                        const errorData = await response.text();
-                        console.error('Error del servidor:', errorData);
-                        throw new Error(`Error del servidor: ${response.status} ${response.statusText}`);
-                    }
-                    
-                } catch (error) {
-                    // Error en la solicitud
-                    console.error('Error al enviar formulario:', error);
-                    errorText.textContent = error.message || 'Por favor, intente nuevamente más tarde o contáctenos por WhatsApp.';
-                    errorMessage.classList.remove('hidden');
-                    successMessage.classList.add('hidden');
-                    
-                    // Track error event
-                    window.dataLayer = window.dataLayer || [];
-                    window.dataLayer.push({
-                        'event': 'form_submission',
-                        'form_type': 'consultor_application',
-                        'status': 'error',
-                        'error': error.message
-                    });
-                    
-                } finally {
-                    // Restaurar botón
-                    submitButton.innerHTML = originalButtonText;
-                    submitButton.disabled = false;
-                }
-            });
-        }
-        
-        // WhatsApp CTA Tracking
-        document.querySelectorAll('a[href*="whatsapp"]').forEach(link => {
-            link.addEventListener('click', function() {
-                // Meta Pixel - Track WhatsApp Click
-                if (typeof fbq !== 'undefined') {
-                    fbq('track', 'Contact', {
-                        method: 'whatsapp'
-                    });
-                }
-                
-                // Google Analytics - Track WhatsApp Event
-                if (typeof gtag !== 'undefined') {
-                    gtag('event', 'whatsapp_click', {
-                        'event_category': 'CTA',
-                        'event_label': this.textContent.trim()
-                    });
-                }
-                
-                // DataLayer push for Google Tag Manager
-                window.dataLayer = window.dataLayer || [];
-                window.dataLayer.push({
-                    'event': 'whatsapp_click',
-                    'cta_text': this.textContent.trim()
+        const showError = text => {
+            errorText.textContent = text;
+            errorMessage.classList.remove('hidden');
+            errorMessage.scrollIntoView({ block: 'center' });
+        };
+
+        registrationForm.addEventListener('submit', async event => {
+            event.preventDefault();
+            successMessage.classList.add('hidden');
+            errorMessage.classList.add('hidden');
+
+            const other = document.getElementById('especificar_normas').value.trim();
+            const standards = [...registrationForm.querySelectorAll('input[name="normas[]"]:checked')]
+                .map(box => box.value === 'Otras' && other ? `Otras: ${other}` : box.value).join(', ');
+            if (!standards) return showError('Seleccione al menos una norma.');
+
+            const data = new FormData(registrationForm);
+            data.set('normas', standards);
+            const button = registrationForm.querySelector('button[type="submit"]');
+            const label = button.innerHTML;
+            button.disabled = true;
+            button.textContent = 'Enviando...';
+            const abort = new AbortController();
+            const timer = setTimeout(() => abort.abort(), 30000);
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    signal: abort.signal,
+                    body: JSON.stringify({
+                        nombre: data.get('nombre'),
+                        email: data.get('email'),
+                        servicio: 'Aplicación a la Red de Consultores',
+                        norma: standards,
+                        mensaje: `Teléfono: ${data.get('telefono')}\nPaís: ${data.get('pais_residencia')}\nExperiencia: ${data.get('experiencia')} años\nNormas: ${standards}\nMotivación: ${data.get('motivacion')}`,
+                        idioma: document.documentElement.lang,
+                        pagina: location.href.split('#')[0]
+                    })
                 });
-            });
-        });
-        
-        // View Content Tracking for Meta
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof fbq !== 'undefined') {
-                fbq('track', 'ViewContent');
+                const result = await response.json();
+                if (!result.ok) throw new Error();
+                fetch(HOJA_RED_URL, { method: 'POST', body: data, mode: 'no-cors' }).catch(() => {});
+                registrationForm.reset();
+                otrasNormasInput.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+                successMessage.scrollIntoView({ block: 'center' });
+            } catch (error) {
+                showError('Por favor, intente nuevamente más tarde o contáctenos por WhatsApp.');
+            } finally {
+                clearTimeout(timer);
+                button.disabled = false;
+                button.innerHTML = label;
             }
         });
-        
-        // Prevenir zoom en inputs en iOS
-        document.addEventListener('touchstart', function() {}, {passive: true});
     </script>
 </body>
 </html>
